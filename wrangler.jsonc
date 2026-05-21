@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "dj-react-ts",
+	"name": "cf-jukebox-ts",
 	"main": "worker/index.ts",
 	"compatibility_date": "2026-05-21",
 	"assets": {
